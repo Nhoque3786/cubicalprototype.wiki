@@ -8,5 +8,3 @@ Hope you like reading this stuff :D
 
 # Useful Stuff:
 [Prototype Edition's To-do](https://github.com/Nhoque3786/cubical/wiki/Prototype-Edition!)
-
-[Full game idea (For the distant future)](https://github.com/Nhoque3786/cubical/wiki/Full-game-idea)
